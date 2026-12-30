@@ -12,7 +12,7 @@ class ChatbotModel:
     def __init__(self):
         self.model_engine = "text-davinci-002"
         self.max_tokens = 2048
-        openai.api_key = 'v1RI90KCDrEbFktChe7AJrqaQZjthMNnpk5aWRwbuLjTYADawSEBxDlfJu5LBctjCRYs%2BfB4MR0eLuBrIdQB4Q%3D%3D'
+        openai.api_key = 'openai_key'
 
     def generate_response(self, prompt):
         response = openai.ChatCompletion.create(
