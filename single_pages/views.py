@@ -60,7 +60,7 @@ from .models import ChatbotModel, Medicine  # ★핵심: DB 모델 임포트
 # API Keys
 OPENAI_API_KEY = settings.OPENAI_API_KEY
 DUR_API_KEY = settings.DUR_API_KEY
-OCR_SECRET_KEY = getattr(settings, 'OCR_SECRET_KEY', 'YldyamVGd29WUU9VSUJSckJPT1JZcHdkTFR3cUJVVko=') # settings로 이동 권장
+OCR_SECRET_KEY = getattr(settings, 'OCR_SECRET_KEY', 'ncloud_key') # settings로 이동 권장
 OCR_API_URL = 'https://rfsoe9oge0.apigw.ntruss.com/custom/v1/33758/04551f065f17fa952a90b63ee0c5a01adda5ab1c7e8b4d2a3cf37ccaf94134ee/general'
 
 # RAG 설정 (LLM & Embeddings)
